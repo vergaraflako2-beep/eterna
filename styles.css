@@ -1,0 +1,264 @@
+
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(180deg, #0f1724, #061025);
+}
+.barra3{
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 14px;
+  color: #9aa7b2;
+  text-align: center;
+  margin-top: 40px;
+  margin-bottom: 20px;
+}
+
+.caja{display:flex;
+  gap:14px;
+  align-items:center;
+  margin-left: 190px;
+  padding-top: 25px;
+  padding-bottom: 15px;
+  
+}
+
+
+p.calidad{margin:0;
+  color:var(--muted);
+  font-size:13px;
+  font-family: 'Times New Roman', Times, serif;
+  color: #9aa7b2;
+}
+h1{
+  font-size:18px;
+  margin:0;
+  color: aliceblue;
+  font-family: 'Times New Roman', Times, serif;
+  margin: 2px;}
+
+
+.barra{
+  font-family: 'Times New Roman', Times, serif;
+  font-size: 25px;
+  color:aliceblue;
+  margin: 15px 6%;
+  display: flex;
+  justify-content:space-between;
+  align-items: center;
+  margin-left: 190px;
+
+}
+
+.barra2{
+color: #9aa7b2;
+margin-left: 222px;
+font-size: 12px;
+margin-right: 107px;
+}
+.logo{
+  font-family: 'Times New Roman', Times, serif;
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, var(--accent), 
+  var(--accent-2));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color:white;
+}
+:root{
+  --accent: #ff6b6b;
+  --accent-2: #4f46e5;}
+
+p { text-align: justify; margin: 0 6%; color: #F9F1E7; font-size: 16.5px; }
+
+
+  .galeria {
+  display: grid;
+  grid-template-columns: repeat(3, 280px);
+  gap: 32px 26px;
+justify-content: center;
+margin-top: 20px;
+grid-auto-rows: minmax(200px auto);
+}
+
+.producto {
+  width: 260px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20%;
+  background: #111827;
+  border-radius: 16px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.35);
+  transition: transform .25 ease, box-shadow .25 ease;
+  transform: translateY(-6px);
+  box-shadow: 0 10px 26px rgba(0,0,0,0.45);
+  border-radius: 20px;
+}
+
+.producto img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 6px;
+  display: block;
+  transition: transform .28s ease, box-shadow .28s ease;
+  
+}
+.contenedor{
+  height: 200px;
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content:center;
+  background: #0f1724, #061025;
+  border-radius: 20px;
+  box-sizing: border-box;
+  border-style: solid;
+  background:#061025;
+  border-color: transparent;
+}
+
+.contenedor img{
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: cover;
+  display: block;
+  object-fit: contain;
+  background: #0f1724, #061025;
+  border-radius: 20px;
+  
+}
+.precio{
+  color: #F9F1E7;
+  font-weight: bold;
+  margin: 10px 0 0 0;
+  text-align: center;
+}
+
+.producto img:hover {
+  transform: rotate(0deg) scale(1.03);
+  box-shadow: 0 12px 30px rgba(0,0,0,.18);
+}
+
+button.ver, button.comprar {
+  font-size: 12px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.botones1{
+  display: flex;
+  gap: 10px; /* Espacio entre los botones */
+  justify-content: center; /* Centra los botones horizontalmente */
+  margin-top: 10px;
+}
+ 
+
+button.ver {
+  background-color: #363836; /* Color verde del botón "Ver" */
+  color: white;}
+
+  button.comprar {
+  background: linear-gradient(90deg, var(--accent), #ff8b8b); /* Color degradado del botón "Comprar" */
+  color: white;
+  padding: 10px 20px;
+  font-size: 12px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+button.comprar:hover {
+  background-color: #f6a800; 
+  transform: scale(1.05); /* Efecto de hover */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+/* Modal */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 1;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0, 0, 0, 0.4);
+  padding-top: 60px;
+}
+
+.modal-content {
+  background-color:whitesmoke;
+  margin: 5% auto;
+  padding: 20px;
+  border: 4px solid #000000;
+  width: 80%;
+  max-width: 500px; /* Limitar el ancho */
+  text-align: center;
+  border-radius: 20px;
+  font-family:'Courier New';
+}
+
+.modal img {
+  max-width: 30%; /* La imagen no puede ser más ancha que el contenedor */
+  height: auto;    /* Mantener la proporción de la imagen */
+  display: block;  /* Evitar espacios extra debajo de la imagen */
+  margin: 0 auto;  /* Centrar la imagen en el modal */
+  border-radius: 10px;
+}
+
+.modal-close {
+  color: #aaa;
+  font-size: 28px;
+  font-weight: bold;
+  float: right;
+  cursor: pointer;
+}
+
+.modal-close:hover,
+.modal-close:focus {
+  color: black;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+/* Estilo del precio */
+.modal p {
+  font-size: 22px;
+  font-weight: bold;
+  color: #2c2e2c; /* Verde para el precio */
+  margin-top: 15px;
+  background-color: #f1f1f1;
+  padding: 10px;
+  border-radius: 5px;
+  display: inline-block;
+  font-family:serif;
+}
+
+.descripcion {
+  font-size: 14px;        /* Tamaño de la fuente */
+  color: #555;            /* Color del texto */
+  margin-top: 10px;       /* Espaciado superior */
+  font-family: serif;  /* Estilo en cursiva */
+}
+
